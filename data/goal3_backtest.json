@@ -29,7 +29,7 @@
       "exactBothSidesAccuracy": 0.08639705882352941
     }
   },
-  "updatedAt": "2026-11-28T19:59:05.210Z",
+  "updatedAt": "2026-11-29T07:23:12.787Z",
   "source": {
     "name": "k-addtimes/jleague_open_data",
     "url": "https://raw.githubusercontent.com/k-addtimes/jleague_open_data/main/current_schedule_file.csv",
