@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T07:23:12.787Z",
+  "generatedAt": "2026-11-29T20:29:03.922Z",
   "status": "predictions_generated",
   "liveData": true,
   "predictionsGenerated": true,
@@ -16,7 +16,7 @@
   "totoSource": {
     "name": "スポーツくじ公式公開ページ",
     "url": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-    "lastFetchedAt": "2026-11-29T07:23:12.787Z",
+    "lastFetchedAt": "2026-11-29T20:29:03.922Z",
     "marketType": "totoGOAL3",
     "round": 1676,
     "deadline": "2026-12-05T12:50:00+09:00",
@@ -25,7 +25,7 @@
   },
   "counts": {
     "scheduleRows": 1140,
-    "historyMatches": 544,
+    "historyMatches": 567,
     "totoFixtures": 3,
     "predictions": 3
   },
@@ -47,24 +47,24 @@
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
-          "0": 0.23215021340786052,
-          "1": 0.4840711293287789,
-          "2": 0.28377865726336066
+          "0": 0.2318482582161877,
+          "1": 0.4865809181587687,
+          "2": 0.28157082362504354
         },
         "homeGoalProbabilities": [
-          0.1689615333746749,
-          0.300427833430888,
-          0.2670929924026888,
-          0.26351764079174833
+          0.16806950479894453,
+          0.2997314012101962,
+          0.26726714337291185,
+          0.26493195061794733
         ],
         "awayGoalProbabilities": [
-          0.26908546715015524,
-          0.3532355503273052,
-          0.23185078580517865,
-          0.14582819671736091
+          0.27065651070220953,
+          0.3537222795170452,
+          0.23114066368127692,
+          0.14448054609946834
         ],
-        "homeExpectedGoals": 1.7780842031344761,
-        "awayExpectedGoals": 1.3127262280953749,
+        "homeExpectedGoals": 1.783377666095667,
+        "awayExpectedGoals": 1.3069047502287097,
         "historyHomeMatches": 12,
         "historyAwayMatches": 12,
         "canonicalHome": "ジェフユナイテッド千葉",
@@ -86,24 +86,24 @@
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
-          "0": 0.23811947268707775,
-          "1": 0.4882457213517146,
-          "2": 0.2736348059612077
+          "0": 0.2545483749358647,
+          "1": 0.5506151309854128,
+          "2": 0.1948364940787224
         },
         "homeGoalProbabilities": [
-          0.18061166577906357,
-          0.3090998967051732,
-          0.2644977159449465,
-          0.24579072157081677
+          0.21004038487318938,
+          0.32775866494086114,
+          0.25572639877962833,
+          0.2064745514063212
         ],
         "awayGoalProbabilities": [
-          0.29415501846785874,
-          0.35994231090612283,
-          0.2202214122595301,
-          0.12568125836648833
+          0.44390355796788966,
+          0.36051536545710317,
+          0.14639590784725168,
+          0.04918516872775555
         ],
-        "homeExpectedGoals": 1.711406045516933,
-        "awayExpectedGoals": 1.2236483769031887,
+        "homeExpectedGoals": 1.5604554578337089,
+        "awayExpectedGoals": 0.8121479519278408,
         "historyHomeMatches": 12,
         "historyAwayMatches": 12,
         "canonicalHome": "セレッソ大阪",
@@ -125,24 +125,24 @@
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
-          "0": 0.2340380930016468,
-          "1": 0.616168924429047,
-          "2": 0.1497929825693062
+          "0": 0.2650579204944303,
+          "1": 0.5698275337559863,
+          "2": 0.16511454574958334
         },
         "homeGoalProbabilities": [
-          0.18061166577906357,
-          0.3090998967051732,
-          0.2644977159449465,
-          0.24579072157081677
+          0.22962985912718947,
+          0.33785132884480223,
+          0.24853806215805727,
+          0.18398074986995103
         ],
         "awayGoalProbabilities": [
-          0.4949759053679421,
-          0.3480899213848671,
-          0.12239645612613541,
-          0.03453771712105537
+          0.5202465864397474,
+          0.33995636755418845,
+          0.11107264790676652,
+          0.02872439809929761
         ],
-        "homeExpectedGoals": 1.711406045516933,
-        "awayExpectedGoals": 0.7032461936225223,
+        "homeExpectedGoals": 1.4712865745289252,
+        "awayExpectedGoals": 0.6534523751143548,
         "historyHomeMatches": 12,
         "historyAwayMatches": 12,
         "canonicalHome": "V・ファーレン長崎",
