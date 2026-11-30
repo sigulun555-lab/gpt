@@ -32,6 +32,16 @@ def sha256_file(path):
             h.update(chunk)
     return h.hexdigest()
 
+def source_code_sha256(script_path=None):
+    """Hash the audit and both numerical modules imported by its workers."""
+    script = Path(__file__).resolve() if script_path is None else Path(script_path).resolve()
+    return {
+        "script": sha256_file(script),
+        "nestedValidation": sha256_file(script.with_name("nested_validation.py")),
+        "optimizerGradient": sha256_file(script.with_name("optimizer_gradient.py")),
+    }
+
+
 
 def normalize_coretype(value):
     return re.sub(r"[^a-z0-9]", "", str(value or "").lower())
@@ -264,6 +274,7 @@ def worker(args):
             "sourceSha256": {
                 "allk": sha256_file(allk_path), "history2026": sha256_file(history_path),
                 "aliases": sha256_file(aliases_path), "csv2025": sha256_file(csv_path),
+                **source_code_sha256(),
             },
             "fitDiagnostics": fits, "predictions": predictions,
         }
@@ -353,7 +364,7 @@ def parent_run(args):
             "sourceSha256": {
                 "allk": sha256_file(args.allk_input), "history2026": sha256_file(args.history2026),
                 "aliases": sha256_file(args.aliases), "csv2025": sha256_file(args.csv2025),
-                "script": sha256_file(script),
+                **source_code_sha256(script),
             },
             "interpretation": (
                 "Complete means native, Haswell and SkylakeX were all verified on one host. "
