@@ -94,5 +94,14 @@ class ControlledOpenBLASDispatchTests(unittest.TestCase):
         self.assertFalse(all(results[x].get("status") == "complete" for x in ("native", "Haswell", "SkylakeX")))
 
 
+    def test_source_code_hashes_include_imported_numerical_modules(self):
+        hashes = AUDIT.source_code_sha256(SCRIPT)
+        self.assertEqual(
+            set(hashes),
+            {"script", "nestedValidation", "optimizerGradient"},
+        )
+        for value in hashes.values():
+            self.assertRegex(value, r"^[0-9a-f]{64}$")
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
