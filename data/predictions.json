@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:47:59.618Z",
+  "generatedAt": "2026-12-05T07:41:57.971Z",
   "status": "predictions_generated",
   "liveData": true,
   "predictionsGenerated": true,
   "totoTargetsConfirmed": true,
-  "round": 1676,
-  "deadline": "2026-12-05T12:50:00+09:00",
-  "saleStart": "2026-11-28T08:00:00+09:00",
+  "round": 1677,
+  "deadline": "2026-12-09T17:50:00+09:00",
+  "saleStart": "2026-12-02T08:00:00+09:00",
   "source": {
     "name": "k-addtimes/jleague_open_data",
     "url": "https://raw.githubusercontent.com/k-addtimes/jleague_open_data/main/current_schedule_file.csv",
@@ -16,16 +16,16 @@
   "totoSource": {
     "name": "スポーツくじ公式公開ページ",
     "url": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-    "lastFetchedAt": "2026-12-04T20:47:59.618Z",
+    "lastFetchedAt": "2026-12-05T07:41:57.971Z",
     "marketType": "totoGOAL3",
-    "round": 1676,
-    "deadline": "2026-12-05T12:50:00+09:00",
+    "round": 1677,
+    "deadline": "2026-12-09T17:50:00+09:00",
     "fixtureCount": 3,
     "teamTargetCount": 6
   },
   "counts": {
     "scheduleRows": 1140,
-    "historyMatches": 568,
+    "historyMatches": 580,
     "totoFixtures": 3,
     "predictions": 3
   },
@@ -37,38 +37,38 @@
     {
       "number": 1,
       "marketType": "totoGOAL3",
-      "date": "2026-12-05",
-      "dateLabel": "12/05",
-      "home": "千葉",
-      "away": "鹿島",
+      "date": "2026-12-09",
+      "dateLabel": "12/09",
+      "home": "Ｇ大阪",
+      "away": "浦和",
       "source": "toto_official_page",
       "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-      "totoRound": 1676,
+      "totoRound": 1677,
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
-          "0": 0.23163357945555518,
-          "1": 0.48713277329446264,
-          "2": 0.2812336472499823
+          "0": 0.2681203745421088,
+          "1": 0.37438728604196236,
+          "2": 0.3574923394159289
         },
         "homeGoalProbabilities": [
-          0.16757341870283726,
-          0.29934204557884686,
-          0.26736239239180504,
-          0.2657221433265108
+          0.2772771451974766,
+          0.3556738610262126,
+          0.22811814390110952,
+          0.13893084987520127
         ],
         "awayGoalProbabilities": [
-          0.27049305045393945,
-          0.3536720634203601,
-          0.23121468044021887,
-          0.14462020568548156
+          0.28733510110342714,
+          0.3583373701664269,
+          0.22344236810032278,
+          0.13088516062982322
         ],
-        "homeExpectedGoals": 1.7863337031374809,
-        "awayExpectedGoals": 1.3075088725082964,
+        "homeExpectedGoals": 1.2827377488068912,
+        "awayExpectedGoals": 1.2471061446733662,
         "historyHomeMatches": 12,
         "historyAwayMatches": 12,
-        "canonicalHome": "ジェフユナイテッド千葉",
-        "canonicalAway": "鹿島アントラーズ",
+        "canonicalHome": "ガンバ大阪",
+        "canonicalAway": "浦和レッズ",
         "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
       },
       "availabilityNote": "未取得"
@@ -76,38 +76,38 @@
     {
       "number": 2,
       "marketType": "totoGOAL3",
-      "date": "2026-12-05",
-      "dateLabel": "12/05",
-      "home": "Ｃ大阪",
-      "away": "水戸",
+      "date": "2026-12-09",
+      "dateLabel": "12/09",
+      "home": "町田",
+      "away": "東京Ｖ",
       "source": "toto_official_page",
       "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-      "totoRound": 1676,
+      "totoRound": 1677,
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
-          "0": 0.2542411248337448,
-          "1": 0.5511757682861693,
-          "2": 0.19458310688008595
+          "0": 0.15510548919448533,
+          "1": 0.7853896896902886,
+          "2": 0.05950482111522606
         },
         "homeGoalProbabilities": [
-          0.2094978106054292,
-          0.3274538748407421,
-          0.25591207812230377,
-          0.20713623643152484
+          0.1059496751425168,
+          0.2378348836134835,
+          0.2669448102948452,
+          0.3892706309491545
         ],
         "awayGoalProbabilities": [
-          0.44373693948460585,
-          0.3605466338065323,
-          0.14647628311067334,
-          0.04924014359818857
+          0.637574962495677,
+          0.2869619200306465,
+          0.06457840127954641,
+          0.010884716194130048
         ],
-        "homeExpectedGoals": 1.5630419902452959,
-        "awayExpectedGoals": 0.8125233707730127,
+        "homeExpectedGoals": 2.2447910604120596,
+        "awayExpectedGoals": 0.45008342063399676,
         "historyHomeMatches": 12,
         "historyAwayMatches": 12,
-        "canonicalHome": "セレッソ大阪",
-        "canonicalAway": "水戸ホーリーホック",
+        "canonicalHome": "FC町田ゼルビア",
+        "canonicalAway": "東京ヴェルディ",
         "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
       },
       "availabilityNote": "未取得"
@@ -115,38 +115,38 @@
     {
       "number": 3,
       "marketType": "totoGOAL3",
-      "date": "2026-12-05",
-      "dateLabel": "12/05",
-      "home": "長崎",
-      "away": "清水",
+      "date": "2026-12-09",
+      "dateLabel": "12/09",
+      "home": "京都",
+      "away": "広島",
       "source": "toto_official_page",
       "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-      "totoRound": 1676,
+      "totoRound": 1677,
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
-          "0": 0.2647125501123462,
-          "1": 0.5703904750629556,
-          "2": 0.16489697482469823
+          "0": 0.21183264090977913,
+          "1": 0.2831267680764102,
+          "2": 0.5050405910138107
         },
         "homeGoalProbabilities": [
-          0.22907053606869096,
-          0.33758704565459985,
-          0.24875528592561205,
-          0.1845871323510971
+          0.21892380225017638,
+          0.33255216149049033,
+          0.2525786117710918,
+          0.19594542448824148
         ],
         "awayGoalProbabilities": [
-          0.520089463894376,
-          0.34001079426999,
-          0.11114178256415122,
-          0.028757959271482753
+          0.12590103936286112,
+          0.26089957231617616,
+          0.27032575417658866,
+          0.3428736341443741
         ],
-        "homeExpectedGoals": 1.4737253050884216,
-        "awayExpectedGoals": 0.6537544362541482,
+        "homeExpectedGoals": 1.5190315446397396,
+        "awayExpectedGoals": 2.0722590825023604,
         "historyHomeMatches": 12,
         "historyAwayMatches": 12,
-        "canonicalHome": "V・ファーレン長崎",
-        "canonicalAway": "清水エスパルス",
+        "canonicalHome": "京都サンガF.C.",
+        "canonicalAway": "サンフレッチェ広島",
         "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
       },
       "availabilityNote": "未取得"
