@@ -5,8 +5,8 @@
   "totoTargetsConfirmed": true,
   "round": 1677,
   "deadline": "2026-12-09T17:50:00+09:00",
-  "lastAttemptAt": "2026-12-05T07:41:57.971Z",
-  "lastSuccessfulFetch": "2026-12-05T07:41:57.971Z",
+  "lastAttemptAt": "2026-12-05T20:27:09.746Z",
+  "lastSuccessfulFetch": "2026-12-05T20:27:09.746Z",
   "lastError": null,
   "source": {
     "name": "k-addtimes/jleague_open_data",
@@ -16,7 +16,7 @@
   "totoSource": {
     "name": "スポーツくじ公式公開ページ",
     "url": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-    "lastFetchedAt": "2026-12-05T07:41:57.971Z",
+    "lastFetchedAt": "2026-12-05T20:27:09.746Z",
     "marketType": "totoGOAL3",
     "round": 1677,
     "deadline": "2026-12-09T17:50:00+09:00",
@@ -25,7 +25,7 @@
   },
   "counts": {
     "scheduleRows": 1140,
-    "historyMatches": 580,
+    "historyMatches": 583,
     "totoFixtures": 3,
     "predictions": 3
   },

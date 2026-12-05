@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T07:41:57.971Z",
+  "generatedAt": "2026-12-05T20:27:09.746Z",
   "status": "predictions_generated",
   "liveData": true,
   "predictionsGenerated": true,
@@ -16,7 +16,7 @@
   "totoSource": {
     "name": "スポーツくじ公式公開ページ",
     "url": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-    "lastFetchedAt": "2026-12-05T07:41:57.971Z",
+    "lastFetchedAt": "2026-12-05T20:27:09.746Z",
     "marketType": "totoGOAL3",
     "round": 1677,
     "deadline": "2026-12-09T17:50:00+09:00",
@@ -25,7 +25,7 @@
   },
   "counts": {
     "scheduleRows": 1140,
-    "historyMatches": 580,
+    "historyMatches": 583,
     "totoFixtures": 3,
     "predictions": 3
   },
@@ -47,24 +47,24 @@
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
-          "0": 0.2681203745421088,
-          "1": 0.37438728604196236,
-          "2": 0.3574923394159289
+          "0": 0.26810332001398185,
+          "1": 0.3733464783308225,
+          "2": 0.3585502016551955
         },
         "homeGoalProbabilities": [
-          0.2772771451974766,
-          0.3556738610262126,
-          0.22811814390110952,
-          0.13893084987520127
+          0.277826108900672,
+          0.35582853071663423,
+          0.22786545111428957,
+          0.13847990926840426
         ],
         "awayGoalProbabilities": [
-          0.28733510110342714,
-          0.3583373701664269,
-          0.22344236810032278,
-          0.13088516062982322
+          0.2866331025406257,
+          0.3581630437700147,
+          0.2237717220822736,
+          0.13143213160708603
         ],
-        "homeExpectedGoals": 1.2827377488068912,
-        "awayExpectedGoals": 1.2471061446733662,
+        "homeExpectedGoals": 1.280759868554505,
+        "awayExpectedGoals": 1.2495522694181869,
         "historyHomeMatches": 12,
         "historyAwayMatches": 12,
         "canonicalHome": "ガンバ大阪",
@@ -86,24 +86,24 @@
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
-          "0": 0.15510548919448533,
-          "1": 0.7853896896902886,
-          "2": 0.05950482111522606
+          "0": 0.15555143085704792,
+          "1": 0.7846380977807548,
+          "2": 0.059810471362197325
         },
         "homeGoalProbabilities": [
-          0.1059496751425168,
-          0.2378348836134835,
-          0.2669448102948452,
-          0.3892706309491545
+          0.10631703313998697,
+          0.23829153143158066,
+          0.2670449516647176,
+          0.3883464837637148
         ],
         "awayGoalProbabilities": [
-          0.637574962495677,
-          0.2869619200306465,
-          0.06457840127954641,
-          0.010884716194130048
+          0.637012352083562,
+          0.2872710605209378,
+          0.06477477394504189,
+          0.010941813450458304
         ],
-        "homeExpectedGoals": 2.2447910604120596,
-        "awayExpectedGoals": 0.45008342063399676,
+        "homeExpectedGoals": 2.241329769970384,
+        "awayExpectedGoals": 0.45096623257197715,
         "historyHomeMatches": 12,
         "historyAwayMatches": 12,
         "canonicalHome": "FC町田ゼルビア",
@@ -125,24 +125,24 @@
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
-          "0": 0.21183264090977913,
-          "1": 0.2831267680764102,
-          "2": 0.5050405910138107
+          "0": 0.2115999932211049,
+          "1": 0.28200993640669353,
+          "2": 0.5063900703722015
         },
         "homeGoalProbabilities": [
-          0.21892380225017638,
-          0.33255216149049033,
-          0.2525786117710918,
-          0.19594542448824148
+          0.2194371723862922,
+          0.33281801533591565,
+          0.2523907643531439,
+          0.19535404792464822
         ],
         "awayGoalProbabilities": [
-          0.12590103936286112,
-          0.26089957231617616,
-          0.27032575417658866,
-          0.3428736341443741
+          0.12539033892706328,
+          0.2603509319386728,
+          0.27028640460395853,
+          0.3439723245303053
         ],
-        "homeExpectedGoals": 1.5190315446397396,
-        "awayExpectedGoals": 2.0722590825023604,
+        "homeExpectedGoals": 1.5166893180250718,
+        "awayExpectedGoals": 2.076323695800145,
         "historyHomeMatches": 12,
         "historyAwayMatches": 12,
         "canonicalHome": "京都サンガF.C.",
