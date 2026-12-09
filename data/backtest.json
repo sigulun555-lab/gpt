@@ -4,7 +4,7 @@
   "logloss": 1.1670429601319317,
   "accuracy": 0.43074324324324326,
   "method": "chronological walk-forward",
-  "updatedAt": "2026-12-08T18:19:39.293Z",
+  "updatedAt": "2026-12-09T11:16:11.938Z",
   "source": {
     "name": "k-addtimes/jleague_open_data",
     "url": "https://raw.githubusercontent.com/k-addtimes/jleague_open_data/main/current_schedule_file.csv",
