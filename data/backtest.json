@@ -1,10 +1,10 @@
 {
-  "n": 592,
-  "brier": 0.6902837474362227,
-  "logloss": 1.1670429601319317,
-  "accuracy": 0.43074324324324326,
+  "n": 593,
+  "brier": 0.6897337064333968,
+  "logloss": 1.1662133248925202,
+  "accuracy": 0.4317032040472175,
   "method": "chronological walk-forward",
-  "updatedAt": "2026-12-09T11:16:11.938Z",
+  "updatedAt": "2026-12-10T02:58:50.227Z",
   "source": {
     "name": "k-addtimes/jleague_open_data",
     "url": "https://raw.githubusercontent.com/k-addtimes/jleague_open_data/main/current_schedule_file.csv",
