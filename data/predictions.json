@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:37:24.343Z",
+  "generatedAt": "2026-12-11T15:01:27.523Z",
   "status": "predictions_generated",
   "liveData": true,
   "predictionsGenerated": true,
@@ -16,7 +16,7 @@
   "totoSource": {
     "name": "スポーツくじ公式公開ページ",
     "url": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-    "lastFetchedAt": "2026-12-10T22:37:24.343Z",
+    "lastFetchedAt": "2026-12-11T15:01:27.523Z",
     "marketType": "totoGOAL3",
     "round": 1679,
     "deadline": "2026-12-12T13:50:00+09:00",
@@ -24,7 +24,7 @@
     "teamTargetCount": 6
   },
   "counts": {
-    "scheduleRows": 1140,
+    "scheduleRows": 1134,
     "historyMatches": 594,
     "totoFixtures": 3,
     "predictions": 3
