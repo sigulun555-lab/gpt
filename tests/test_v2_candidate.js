@@ -31,6 +31,12 @@ assert.equal(v2.competitionUsed, 'J1');
 assert.equal(v2.historyHomeMatches, 4);
 assert.equal(v2.historyAwayMatches, 4);
 
+// The default candidate mode matches the pooled baseline selected by the holdout benchmark.
+const defaultCandidate = predictV2(history, fixture, { aliases, window: 8, k: 12 });
+const explicitPooled = predictV2(history, fixture, { aliases, competitionAware: false, window: 8, k: 12 });
+assert.deepEqual(defaultCandidate.homeGoalProbabilities, explicitPooled.homeGoalProbabilities);
+assert.deepEqual(defaultCandidate.awayGoalProbabilities, explicitPooled.awayGoalProbabilities);
+
 // A different-competition score must not contaminate a J1 prediction.
 const withoutJ2 = history.filter(match => match.competition === 'J1');
 const isolated = predictV2(withoutJ2, fixture, { aliases, competitionAware: true, window: 8, k: 12 });
