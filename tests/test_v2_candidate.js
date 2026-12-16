@@ -17,7 +17,7 @@ const history = [
   { date: '2026-01-15', competition: 'J1', home: 'C大阪', away: '柏', home_goals: 3, away_goals: 1 },
   { date: '2026-01-22', competition: 'J1', home: '柏', away: 'C大阪', home_goals: 0, away_goals: 2 },
   { date: '2026-01-05', competition: 'J2', home: 'C大阪', away: '柏', home_goals: 8, away_goals: 0 }
-];
+].sort((a, b) => a.date.localeCompare(b.date));
 const fixture = { date: '2026-02-01', competition: 'J1', home: 'Ｃ大阪', away: '柏レイソル' };
 
 const v2 = predictV2(history, fixture, { aliases, competitionAware: true, window: 8, k: 12 });
