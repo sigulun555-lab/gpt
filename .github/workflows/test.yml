@@ -1,0 +1,34 @@
+name: Prediction pipeline tests
+on:
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'model.js'
+      - 'app.js'
+      - 'package.json'
+      - '.github/workflows/test.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'model.js'
+      - 'app.js'
+      - 'package.json'
+      - '.github/workflows/test.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --check model.js
+          node --check scripts/auto_pipeline.js
+          node --check app.js
+          npm test
