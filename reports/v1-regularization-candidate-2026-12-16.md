@@ -81,11 +81,11 @@ Top-pick accuracy is unchanged versus current V1; Brier and Log Loss improve.
 
 ### GOAL3 holdout
 
-The training-only selection chose competitionAware=true, k=12, window=8.
+The training-only selection chose competitionAware=false, k=12, window=8.
 
 | Model | Accuracy per team target | Brier | Log Loss | Both sides exact per match |
 |---|---:|---:|---:|---:|
-| V2 regularized candidate | 40.49% | 0.71432 | 1.31146 | 15.76% |
+| V2 regularized candidate | 40.49% | 0.71354 | 1.30971 | 16.30% |
 | Current V1 | 32.07% | 0.73381 | 1.35841 | 11.96% |
 | Empirical Laplace baseline | 38.32% | 0.72116 | 1.32754 | 10.87% |
 
