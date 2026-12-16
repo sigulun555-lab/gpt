@@ -1,0 +1,33 @@
+name: Research candidate checks
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'model_v2_experimental.js'
+      - 'tests/test_v2_candidate.js'
+      - 'scripts/benchmark_v1_regularization.js'
+      - 'reports/v1-regularization-candidate-2026-12-16.md'
+      - '.github/workflows/test-v2-candidate.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax checks
+        run: |
+          node --check model_v2_experimental.js
+          node --check scripts/benchmark_v1_regularization.js
+          node --check tests/test_v2_candidate.js
+      - name: Candidate regression tests
+        run: node tests/test_v2_candidate.js
+      - name: Reproduce frozen 70/30 temporal benchmark
+        run: node scripts/benchmark_v1_regularization.js
