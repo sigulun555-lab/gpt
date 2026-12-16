@@ -50,10 +50,12 @@ function parseToto(html,now=new Date(),sourceUrl=TOTO_URLS[0]){
  const commodityInputAttrs=[...String(html).matchAll(/<input\b([^>]*)>/gi)].map(m=>m[1])
   .find(attrs=>/\bname=["']commodityId["']/i.test(attrs));
  const commodityIdMatch=commodityInputAttrs&&commodityInputAttrs.match(/\bvalue=["']?(\d+)["']?/i);
+ const sourceCommodityId=String(sourceUrl||'').match(/[?&]commodityId=(\d+)/i);
  const marketType=commodityIdMatch
   ?(commodityIdMatch[1]==='05'?'totoGOAL2':commodityIdMatch[1]==='02'?'totoGOAL3':commodityIdMatch[1]==='01'?'toto':null)
   :selectedMarket?(/GOAL\s*2/i.test(selectedMarket[1])?'totoGOAL2':/GOAL\s*3/i.test(selectedMarket[1])?'totoGOAL3':'toto')
   :marketHeader?(/GOAL\s*2/i.test(marketHeader[1])?'totoGOAL2':/GOAL\s*3/i.test(marketHeader[1])?'totoGOAL3':'toto')
+  :sourceCommodityId?(sourceCommodityId[1]==='05'?'totoGOAL2':sourceCommodityId[1]==='02'?'totoGOAL3':sourceCommodityId[1]==='01'?'toto':null)
   :null;
  const sale=plain.match(/販売期間\s*(\d{4}[/-]\d{1,2}[/-]\d{1,2}\s+\d{1,2}:\d{2})\s*[～〜~\-]\s*(\d{4}[/-]\d{1,2}[/-]\d{1,2}\s+\d{1,2}:\d{2})/);
  const saleEnd=plain.match(/販売終了日\s*(\d{4})年(\d{1,2})月(\d{1,2})日[\s\S]{0,100}?当サイト\s*\(ネット決済\)\s*(\d{1,2}):(\d{2})/);
