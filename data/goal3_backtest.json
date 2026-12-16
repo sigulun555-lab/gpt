@@ -1,35 +1,35 @@
 {
   "method": "chronological walk-forward; training uses matches with date strictly earlier than each target date",
   "target": "home and away goals categorized as 0, 1, 2, 3+",
-  "sourceRows": 594,
-  "testMatches": 594,
-  "teamGoalTargets": 1188,
+  "sourceRows": 626,
+  "testMatches": 626,
+  "teamGoalTargets": 1252,
   "testStartDate": "2026-08-07",
-  "testEndDate": "2026-12-09",
+  "testEndDate": "2026-12-16",
   "models": {
     "teamAdjustedPoisson": {
-      "targetCount": 1188,
-      "accuracy": 0.2962962962962963,
-      "brier": 0.7965809216969458,
-      "logloss": 1.5326854907859615,
-      "exactBothSidesAccuracy": 0.10774410774410774
+      "targetCount": 1252,
+      "accuracy": 0.2979233226837061,
+      "brier": 0.7949173924660545,
+      "logloss": 1.5299378176885048,
+      "exactBothSidesAccuracy": 0.11182108626198083
     },
     "leagueMeanPoisson": {
-      "targetCount": 1188,
-      "accuracy": 0.335016835016835,
-      "brier": 0.750514892895249,
-      "logloss": 1.3932254157641866,
-      "exactBothSidesAccuracy": 0.10101010101010101
+      "targetCount": 1252,
+      "accuracy": 0.3354632587859425,
+      "brier": 0.7501477872499898,
+      "logloss": 1.392490023741541,
+      "exactBothSidesAccuracy": 0.10063897763578275
     },
     "empiricalLaplaceBaseline": {
-      "targetCount": 1188,
-      "accuracy": 0.32491582491582494,
-      "brier": 0.7424010075108133,
-      "logloss": 1.369397824979488,
-      "exactBothSidesAccuracy": 0.09090909090909091
+      "targetCount": 1252,
+      "accuracy": 0.3258785942492013,
+      "brier": 0.7423443952744896,
+      "logloss": 1.369599557259771,
+      "exactBothSidesAccuracy": 0.09105431309904154
     }
   },
-  "updatedAt": "2026-12-11T15:01:27.523Z",
+  "updatedAt": "2026-12-16T21:01:29.211Z",
   "source": {
     "name": "k-addtimes/jleague_open_data",
     "url": "https://raw.githubusercontent.com/k-addtimes/jleague_open_data/main/current_schedule_file.csv",
