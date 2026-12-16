@@ -28,8 +28,8 @@ for (const probabilities of [v2.homeGoalProbabilities, v2.awayGoalProbabilities]
 }
 assert.ok(Math.abs(Object.values(v2.probabilities).reduce((sum, value) => sum + value, 0) - 1) < 1e-12);
 assert.equal(v2.competitionUsed, 'J1');
-assert.equal(v2.historyHomeMatches, 2);
-assert.equal(v2.historyAwayMatches, 2);
+assert.equal(v2.historyHomeMatches, 4);
+assert.equal(v2.historyAwayMatches, 4);
 
 // A different-competition score must not contaminate a J1 prediction.
 const withoutJ2 = history.filter(match => match.competition === 'J1');
