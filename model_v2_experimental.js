@@ -52,7 +52,7 @@ function predictV2(history, fixture, options = {}) {
 
   const window = options.window === undefined ? 8 : Number(options.window);
   const k = options.k === undefined ? 12 : Number(options.k);
-  const competitionAware = options.competitionAware !== false;
+  const competitionAware = options.competitionAware === true;
   if (!Number.isInteger(window) || window < 1) throw new RangeError('window must be a positive integer');
   if (!Number.isFinite(k) || k < 0) throw new RangeError('k must be a non-negative finite number');
 
