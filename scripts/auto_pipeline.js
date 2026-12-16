@@ -40,7 +40,10 @@ function parseToto(html,now=new Date(),sourceUrl=TOTO_URLS[0]){
  const selectedInputAttrs=[...String(html).matchAll(/<input\b([^>]*)>/gi)].map(m=>m[1])
   .find(attrs=>/\bname=["'](?:holdCntId|kaiCntId|roundNo)["']/i.test(attrs)&&/\bvalue=["']\d+["']/i.test(attrs));
  const selectedInputMatch=selectedInputAttrs&&selectedInputAttrs.match(/\bvalue=["'](\d+)["']/i);
- const rm=plain.match(/〖開催回〗\s*第\s*(\d+)\s*回/)||plain.match(/【開催回】\s*第\s*(\d+)\s*回/)||plain.match(/第\s*(\d+)\s*回\s*totoくじ情報/);
+ const rm=plain.match(/〖開催回〗\s*第\s*(\d+)\s*回/)
+  ||plain.match(/【開催回】\s*第\s*(\d+)\s*回/)
+  ||plain.match(/第\s*(\d+)\s*回\s*(?:toto\s*)?(?:GOAL\s*[23]|くじ情報)/i)
+  ||plain.match(/第\s*(\d+)\s*回/);
  const round=selectedOptionMatch?+selectedOptionMatch[1]:selectedInputMatch?+selectedInputMatch[1]:rm?+rm[1]:null;
  const selectedMarket=plain.match(/[〖【]くじ[〗】]\s*(toto\s*GOAL\s*[23]|toto)/i);
  const marketHeader=plain.match(/第\s*\d+\s*回\s*(toto\s*GOAL\s*[23]|toto)\s*くじ情報/i);
