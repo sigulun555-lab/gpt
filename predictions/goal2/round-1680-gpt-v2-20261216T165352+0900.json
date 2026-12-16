@@ -1,0 +1,118 @@
+{
+  "schema": "toto-goal2-forecast/v1",
+  "round": 1680,
+  "lottery": "totoGOAL2",
+  "model": "GPT V2 regularized Poisson log-linear attack/defence",
+  "generated_at": "2026-12-16T16:53:52+09:00",
+  "status": "immutable pre-deadline research forecast; not production",
+  "market_data_used": false,
+  "fixture_cutoff": "2026-12-16",
+  "history": {
+    "repository_file": "data/history.json",
+    "rows": 594,
+    "latest_match_date": "2026-12-09",
+    "filter": "strict match date < fixture date"
+  },
+  "model_source": {
+    "repository": "sigulun555-lab/gpt",
+    "ref": "research/toto-v2-independent-model-20261216",
+    "path": "model_v2.js",
+    "blob_sha": "99e0ed1de41bcb34d016bbff85fea21f2d88c94d"
+  },
+  "optimizer": {
+    "penalty": 30,
+    "iterations": 1800,
+    "learning_rate": 0.06,
+    "converged_iterations": 61,
+    "gradient_norm": 0.000005117837678112644
+  },
+  "probability_categories": [
+    "0",
+    "1",
+    "2",
+    "3+"
+  ],
+  "predictions": [
+    {
+      "match_no": 1,
+      "home": "鹿島",
+      "away": "町田",
+      "expected_goals": {
+        "home": 1.4336390596,
+        "away": 1.5166054431
+      },
+      "home_goal_probabilities": [
+        0.2384396454,
+        0.3418363891,
+        0.2450349997,
+        0.1746889658
+      ],
+      "away_goal_probabilities": [
+        0.2194555784,
+        0.3328275248,
+        0.2523840178,
+        0.195332879
+      ],
+      "home_goal_percent": [
+        23.84,
+        34.18,
+        24.5,
+        17.47
+      ],
+      "away_goal_percent": [
+        21.95,
+        33.28,
+        25.24,
+        19.53
+      ],
+      "derived_1x2_percent": {
+        "home": 35.91,
+        "draw": 24.51,
+        "away": 39.58
+      }
+    },
+    {
+      "match_no": 2,
+      "home": "G大阪",
+      "away": "柏",
+      "expected_goals": {
+        "home": 1.3611967666,
+        "away": 1.4484167677
+      },
+      "home_goal_probabilities": [
+        0.2563537976,
+        0.3489479604,
+        0.2374934177,
+        0.1572048242
+      ],
+      "away_goal_probabilities": [
+        0.2349419615,
+        0.3402938765,
+        0.2464436783,
+        0.1783204837
+      ],
+      "home_goal_percent": [
+        25.64,
+        34.89,
+        23.75,
+        15.72
+      ],
+      "away_goal_percent": [
+        23.49,
+        34.03,
+        24.64,
+        17.83
+      ],
+      "derived_1x2_percent": {
+        "home": 35.42,
+        "draw": 25.2,
+        "away": 39.37
+      }
+    }
+  ],
+  "caveats": [
+    "Model is a first research implementation under open draft PR #35; not yet validated for production adoption.",
+    "History is a community-sourced dataset last updated through 2026-12-09; no later match rows were present in the repository snapshot.",
+    "Probabilities are model outputs, not guaranteed outcomes; 3+ is a single capped category."
+  ]
+}
