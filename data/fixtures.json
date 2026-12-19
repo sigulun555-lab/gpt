@@ -4,26 +4,26 @@
     {
       "marketType": "totoGOAL3",
       "matchNumber": 1,
-      "home": "京都",
-      "away": "岡山",
-      "round": 1681,
-      "deadline": "2026-12-19T12:50:00+09:00"
+      "home": "ﾚｳﾞｧｰ",
+      "away": "ﾌﾗﾝｸﾌﾙ",
+      "round": 1682,
+      "deadline": "2026-12-19T19:00:00+09:00"
     },
     {
       "marketType": "totoGOAL3",
       "matchNumber": 2,
-      "home": "長崎",
-      "away": "浦和",
-      "round": 1681,
-      "deadline": "2026-12-19T12:50:00+09:00"
+      "home": "ﾌﾗｲﾌﾞﾙ",
+      "away": "ｼｭﾂｯﾄ",
+      "round": 1682,
+      "deadline": "2026-12-19T19:00:00+09:00"
     },
     {
       "marketType": "totoGOAL3",
       "matchNumber": 3,
-      "home": "川崎Ｆ",
-      "away": "柏",
-      "round": 1681,
-      "deadline": "2026-12-19T12:50:00+09:00"
+      "home": "ｼｬﾙｹ",
+      "away": "ﾒﾝﾍﾝ",
+      "round": 1682,
+      "deadline": "2026-12-19T19:00:00+09:00"
     }
   ]
 }
