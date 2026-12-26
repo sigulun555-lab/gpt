@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T05:49:55.328Z",
+  "generatedAt": "2026-12-26T12:58:37.514Z",
   "status": "predictions_generated",
   "liveData": true,
   "predictionsGenerated": true,
   "totoTargetsConfirmed": true,
-  "round": 1684,
-  "deadline": "2026-12-26T19:00:00+09:00",
-  "saleStart": "2026-12-19T08:00:00+09:00",
+  "round": 1685,
+  "deadline": "2026-12-29T19:00:00+09:00",
+  "saleStart": "2026-12-26T08:00:00+09:00",
   "source": {
     "name": "k-addtimes/jleague_open_data",
     "url": "https://raw.githubusercontent.com/k-addtimes/jleague_open_data/main/current_schedule_file.csv",
@@ -16,10 +16,10 @@
   "totoSource": {
     "name": "スポーツくじ公式公開ページ",
     "url": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-    "lastFetchedAt": "2026-12-26T05:49:55.328Z",
+    "lastFetchedAt": "2026-12-26T12:58:37.514Z",
     "marketType": "totoGOAL3",
-    "round": 1684,
-    "deadline": "2026-12-26T19:00:00+09:00",
+    "round": 1685,
+    "deadline": "2026-12-29T19:00:00+09:00",
     "fixtureCount": 3,
     "teamTargetCount": 6
   },
@@ -37,52 +37,13 @@
     {
       "number": 1,
       "marketType": "totoGOAL3",
-      "date": "2026-12-26",
-      "dateLabel": "12/26",
-      "home": "ｱｽﾄﾝ",
+      "date": "2026-12-30",
+      "dateLabel": "12/30",
+      "home": "ﾊﾙｼﾃｨ",
       "away": "ﾘｰｽﾞ",
       "source": "toto_official_page",
       "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-      "totoRound": 1684,
-      "totoTargetConfirmed": true,
-      "prediction": {
-        "probabilities": {
-          "0": 0.25619739672880854,
-          "1": 0.4250475973438119,
-          "2": 0.3187550059273796
-        },
-        "homeGoalProbabilities": [
-          0.23098354493818327,
-          0.3384853205697905,
-          0.24800968456843142,
-          0.18252144992359476
-        ],
-        "awayGoalProbabilities": [
-          0.2910451906435724,
-          0.359230306061642,
-          0.22169480366225547,
-          0.12802969963253003
-        ],
-        "homeExpectedGoals": 1.4654088050314464,
-        "awayExpectedGoals": 1.2342767295597483,
-        "historyHomeMatches": 0,
-        "historyAwayMatches": 0,
-        "canonicalHome": "アストン",
-        "canonicalAway": "リーズ",
-        "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
-      },
-      "availabilityNote": "未取得"
-    },
-    {
-      "number": 2,
-      "marketType": "totoGOAL3",
-      "date": "2026-12-27",
-      "dateLabel": "12/27",
-      "home": "ﾊﾙｼﾃｨ",
-      "away": "ﾘｳﾞｧﾌﾟ",
-      "source": "toto_official_page",
-      "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-      "totoRound": 1684,
+      "totoRound": 1685,
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
@@ -107,21 +68,21 @@
         "historyHomeMatches": 0,
         "historyAwayMatches": 0,
         "canonicalHome": "ハルシティ",
-        "canonicalAway": "リヴァプ",
+        "canonicalAway": "リーズ",
         "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
       },
       "availabilityNote": "未取得"
     },
     {
-      "number": 3,
+      "number": 2,
       "marketType": "totoGOAL3",
-      "date": "2026-12-27",
-      "dateLabel": "12/27",
-      "home": "ｺｳﾞｪﾝﾄ",
-      "away": "ﾁｪﾙｼｰ",
+      "date": "2026-12-30",
+      "dateLabel": "12/30",
+      "home": "ﾄﾃﾅﾑ",
+      "away": "ﾌﾞﾗｲﾄﾝ",
       "source": "toto_official_page",
       "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-      "totoRound": 1684,
+      "totoRound": 1685,
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
@@ -145,8 +106,47 @@
         "awayExpectedGoals": 1.2342767295597483,
         "historyHomeMatches": 0,
         "historyAwayMatches": 0,
-        "canonicalHome": "コヴェント",
-        "canonicalAway": "チェルシー",
+        "canonicalHome": "トテナム",
+        "canonicalAway": "ブライトン",
+        "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
+      },
+      "availabilityNote": "未取得"
+    },
+    {
+      "number": 3,
+      "marketType": "totoGOAL3",
+      "date": "2026-12-31",
+      "dateLabel": "12/31",
+      "home": "ｱｽﾄﾝ",
+      "away": "ﾘｳﾞｧﾌﾟ",
+      "source": "toto_official_page",
+      "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
+      "totoRound": 1685,
+      "totoTargetConfirmed": true,
+      "prediction": {
+        "probabilities": {
+          "0": 0.25619739672880854,
+          "1": 0.4250475973438119,
+          "2": 0.3187550059273796
+        },
+        "homeGoalProbabilities": [
+          0.23098354493818327,
+          0.3384853205697905,
+          0.24800968456843142,
+          0.18252144992359476
+        ],
+        "awayGoalProbabilities": [
+          0.2910451906435724,
+          0.359230306061642,
+          0.22169480366225547,
+          0.12802969963253003
+        ],
+        "homeExpectedGoals": 1.4654088050314464,
+        "awayExpectedGoals": 1.2342767295597483,
+        "historyHomeMatches": 0,
+        "historyAwayMatches": 0,
+        "canonicalHome": "アストン",
+        "canonicalAway": "リヴァプ",
         "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
       },
       "availabilityNote": "未取得"
