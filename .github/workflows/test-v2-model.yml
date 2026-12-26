@@ -1,0 +1,27 @@
+name: Test independent toto V2 model
+
+on:
+  pull_request:
+    paths:
+      - "model_v2.js"
+      - "tests/test_v2_model.js"
+      - ".github/workflows/test-v2-model.yml"
+  push:
+    branches:
+      - "research/toto-v2-independent-model-20261216"
+    paths:
+      - "model_v2.js"
+      - "tests/test_v2_model.js"
+      - ".github/workflows/test-v2-model.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node --check model_v2.js
+      - run: node --check tests/test_v2_model.js
+      - run: node tests/test_v2_model.js
