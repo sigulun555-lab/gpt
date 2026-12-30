@@ -56,6 +56,15 @@ assert.equal(goal3Built.fixtures.fixtures[0].matchNumber,1);
 assert.equal(goal3Built.fixtures.fixtures[0].round,1666);
 assert.equal(goal3Built.fixtures.fixtures[0].deadline,'2026-10-28T18:50:00+09:00');
 
+
+const goal2Rows=[['12/16','鹿島','その他データ','19.69%','1.94点'],['','町田','その他データ','21.64%','2.06点'],['12/16','Ｇ大阪','その他データ','28.85%','1.06点'],['','柏','その他データ','14.26%','2.06点']];
+const goal2Html='<div>〖開催回〗 第 1680 回 〖くじ〗 totoGOAL2 マルチ 販売期間 2026/12/09 08:00 ～ 2026/12/16 18:50</div><input name="commodityId" value="05">'+goal2Rows.map(cells=>'<tr>'+cells.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('');
+const goal2Parsed=parseToto(goal2Html,new Date('2026-12-16T05:00:00+09:00'));
+assert.equal(goal2Parsed.marketType,'totoGOAL2');assert.equal(goal2Parsed.round,1680);assert.equal(goal2Parsed.fixtures.length,2);
+assert.deepEqual(goal2Parsed.fixtures.map(f=>[f.number,f.home,f.away]),[[1,'鹿島','町田'],[2,'Ｇ大阪','柏']]);
+const goal2Built=build('"2025","J1","R1","2025/01/01","2025-01-01T12:00:00+09:00","Home","2-0","Away"',goal2Html,new Date('2026-12-16T05:00:00+09:00'));
+assert.equal(goal2Built.payload.totoTargetsConfirmed,true);assert.equal(goal2Built.payload.predictions.length,2);assert.equal(goal2Built.fixtures.fixtures.length,2);
+
 const notConfirmed=build('"2025","J1","R1","2025/01/01","2025-01-01T12:00:00+09:00","Home","2-0","Away"','<html>none</html>',new Date('2026-10-22T00:00:00Z'));assert.equal(notConfirmed.payload.predictionsGenerated,false);assert.equal(notConfirmed.payload.predictions.length,0);
 console.log('PASS parser, score, probability normalization, toto 13-fixture parsing, totoGOAL3 six-team-row normalization, fixture-only data contract, and safe no-target behavior');
 
