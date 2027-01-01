@@ -5,25 +5,25 @@
       "marketType": "totoGOAL3",
       "matchNumber": 1,
       "home": "ﾌﾞﾗｲﾄﾝ",
-      "away": "ﾏﾝU",
-      "round": 1686,
-      "deadline": "2027-01-01T19:00:00+09:00"
+      "away": "ﾎﾞﾝﾏｳｽ",
+      "round": 1687,
+      "deadline": "2027-01-05T19:00:00+09:00"
     },
     {
       "marketType": "totoGOAL3",
       "matchNumber": 2,
-      "home": "ﾘｳﾞｧﾌﾟ",
-      "away": "ｺｳﾞｪﾝﾄ",
-      "round": 1686,
-      "deadline": "2027-01-01T19:00:00+09:00"
+      "home": "ｻﾝﾀﾞｰ",
+      "away": "ﾘｳﾞｧﾌﾟ",
+      "round": 1687,
+      "deadline": "2027-01-05T19:00:00+09:00"
     },
     {
       "marketType": "totoGOAL3",
       "matchNumber": 3,
-      "home": "ﾏﾝC",
-      "away": "ﾄﾃﾅﾑ",
-      "round": 1686,
-      "deadline": "2027-01-01T19:00:00+09:00"
+      "home": "ｲﾌﾟｽ",
+      "away": "ｺｳﾞｪﾝﾄ",
+      "round": 1687,
+      "deadline": "2027-01-05T19:00:00+09:00"
     }
   ]
 }

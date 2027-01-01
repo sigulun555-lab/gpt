@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T06:50:03.616Z",
+  "generatedAt": "2027-01-01T19:49:53.134Z",
   "status": "predictions_generated",
   "liveData": true,
   "predictionsGenerated": true,
   "totoTargetsConfirmed": true,
-  "round": 1686,
-  "deadline": "2027-01-01T19:00:00+09:00",
+  "round": 1687,
+  "deadline": "2027-01-05T19:00:00+09:00",
   "saleStart": "2026-12-29T08:00:00+09:00",
   "source": {
     "name": "k-addtimes/jleague_open_data",
@@ -16,10 +16,10 @@
   "totoSource": {
     "name": "スポーツくじ公式公開ページ",
     "url": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-    "lastFetchedAt": "2027-01-01T06:50:03.616Z",
+    "lastFetchedAt": "2027-01-01T19:49:53.134Z",
     "marketType": "totoGOAL3",
-    "round": 1686,
-    "deadline": "2027-01-01T19:00:00+09:00",
+    "round": 1687,
+    "deadline": "2027-01-05T19:00:00+09:00",
     "fixtureCount": 3,
     "teamTargetCount": 6
   },
@@ -37,13 +37,13 @@
     {
       "number": 1,
       "marketType": "totoGOAL3",
-      "date": "2027-01-02",
-      "dateLabel": "01/02",
+      "date": "2027-01-06",
+      "dateLabel": "01/06",
       "home": "ﾌﾞﾗｲﾄﾝ",
-      "away": "ﾏﾝU",
+      "away": "ﾎﾞﾝﾏｳｽ",
       "source": "toto_official_page",
       "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-      "totoRound": 1686,
+      "totoRound": 1687,
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
@@ -68,7 +68,7 @@
         "historyHomeMatches": 0,
         "historyAwayMatches": 0,
         "canonicalHome": "ブライトン",
-        "canonicalAway": "マンU",
+        "canonicalAway": "ボンマウス",
         "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
       },
       "availabilityNote": "未取得"
@@ -76,13 +76,13 @@
     {
       "number": 2,
       "marketType": "totoGOAL3",
-      "date": "2027-01-03",
-      "dateLabel": "01/03",
-      "home": "ﾘｳﾞｧﾌﾟ",
-      "away": "ｺｳﾞｪﾝﾄ",
+      "date": "2027-01-06",
+      "dateLabel": "01/06",
+      "home": "ｻﾝﾀﾞｰ",
+      "away": "ﾘｳﾞｧﾌﾟ",
       "source": "toto_official_page",
       "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-      "totoRound": 1686,
+      "totoRound": 1687,
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
@@ -106,8 +106,8 @@
         "awayExpectedGoals": 1.2342767295597483,
         "historyHomeMatches": 0,
         "historyAwayMatches": 0,
-        "canonicalHome": "リヴァプ",
-        "canonicalAway": "コヴェント",
+        "canonicalHome": "サンダー",
+        "canonicalAway": "リヴァプ",
         "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
       },
       "availabilityNote": "未取得"
@@ -115,13 +115,13 @@
     {
       "number": 3,
       "marketType": "totoGOAL3",
-      "date": "2027-01-04",
-      "dateLabel": "01/04",
-      "home": "ﾏﾝC",
-      "away": "ﾄﾃﾅﾑ",
+      "date": "2027-01-07",
+      "dateLabel": "01/07",
+      "home": "ｲﾌﾟｽ",
+      "away": "ｺｳﾞｪﾝﾄ",
       "source": "toto_official_page",
       "sourceUrl": "https://sp.toto-dream.com/dcs/subos/screen/ss01/sssl014/PGSSSL01401InittotoSP.form?commodityId=02&gameAssortment=1",
-      "totoRound": 1686,
+      "totoRound": 1687,
       "totoTargetConfirmed": true,
       "prediction": {
         "probabilities": {
@@ -145,8 +145,8 @@
         "awayExpectedGoals": 1.2342767295597483,
         "historyHomeMatches": 0,
         "historyAwayMatches": 0,
-        "canonicalHome": "マンC",
-        "canonicalAway": "トテナム",
+        "canonicalHome": "イプス",
+        "canonicalAway": "コヴェント",
         "method": "Poisson baseline using earlier results only; normalized team aliases; shared score-rate basis"
       },
       "availabilityNote": "未取得"
